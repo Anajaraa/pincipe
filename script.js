@@ -21,10 +21,6 @@ const slides = [
   { src: "images/WhatsApp Image 2026-07-14 at 23.18.09.jpeg", phrase: "guardo cada momento nosso com carinho" },
 ];
 
-// Cole aqui a letra da música (apenas se você tiver os direitos/autorização de uso).
-// Deixe vazio ("") para manter o aviso padrão na tela.
-const lyrics = "";
-
 let i = 0;
 const INTERVAL_MS = 4500;
 
@@ -79,10 +75,3 @@ function resetInterval() {
 renderCarousel();
 resetInterval();
 
-// Letra
-const lyricsBox = document.getElementById("lyricsBox");
-if (lyrics.trim() !== "") {
-  lyricsBox.textContent = lyrics;
-  lyricsBox.classList.remove("lyrics-placeholder");
-  lyricsBox.classList.add("lyrics-text");
-}
